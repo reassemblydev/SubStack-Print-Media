@@ -20,7 +20,7 @@ a{color:var(--red)}a:hover{color:var(--ink)}
 .rules{border-top:1px solid var(--ink);border-bottom:7px solid var(--ink)}
 .r{color:var(--red)}i,em{font-style:italic}
 h2.sec{font-size:clamp(30px,4vw,44px);line-height:1.1;text-align:center;margin:0 0 24px}
-section.band{padding:clamp(48px,7vw,88px) 0 0}
+section.band{padding-top:clamp(48px,7vw,88px)}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -28,12 +28,13 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 <body>
 
 <style>
-.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:16px 0;border-bottom:1px solid var(--ink)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-block:16px;border-bottom:1px solid var(--ink)}
 .mono{font-size:30px;line-height:1;border-top:1px solid var(--ink);border-bottom:4px solid var(--ink);padding:5px 4px 2px;text-decoration:none;color:var(--ink)}
 .top nav{display:flex;flex-wrap:wrap;gap:0 20px}
 .top nav a{color:var(--ink);text-decoration:none;font-size:17px;padding:11px 0}
 .top nav a:hover{color:var(--red)}
 @media(min-width:900px){.top{position:sticky;top:0;background:var(--bg);z-index:5}}
+@media(max-width:700px){.top{flex-wrap:nowrap;gap:16px;padding-block:10px}.top nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:0 18px;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent)}.top nav::-webkit-scrollbar{display:none}.top nav a{flex:none;font-size:16px}.mono{font-size:26px;flex:none}}
 </style>
 <header class="wrap top">
 <a class="mono" href="#top" aria-label="Nikki's Theme, back to top">N<span class="r">.</span></a>
@@ -50,7 +51,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .lede{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:32px;margin-top:32px;align-items:start}
 .lede p{margin:0;font-size:clamp(22px,2.6vw,32px);line-height:1.36;text-align:justify;hyphens:auto}
 .lede aside{border-left:1px solid var(--ink);padding-left:20px;font-size:16px;line-height:1.45}
-@media(max-width:700px){.lede{grid-template-columns:minmax(0,1fr)}.lede aside{border-left:0;border-top:1px solid var(--ink);padding:12px 0 0}}
+@media(max-width:700px){.lede{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:24px}.lede p{text-align:left;hyphens:manual}.lede aside{border-left:0;border-top:1px solid var(--ink);padding:12px 0 0}.ears,.dateline{font-size:14px}.dateline{flex-direction:column;align-items:center;text-align:center}}
 </style>
 <main id="top">
 <section class="wrap hero">
@@ -95,6 +96,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .cta input{width:300px;max-width:100%;height:48px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);padding:0 14px;font:16px Radley,Georgia,serif}
 .cta button{height:48px;border:0;background:var(--red);color:var(--bg);padding:0 24px;font:16px Radley,Georgia,serif;cursor:pointer}
 .note{font-size:14px;color:var(--soft);font-style:italic;margin:10px 0 0;text-align:center}
+@media(max-width:600px){.site{padding:14px}.s-top .btn{padding:12px 16px}.s-plate{justify-content:center;padding-bottom:4px}.s-plate small{display:none}.s-nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:0 18px;scrollbar-width:none}.s-nav span{flex:none}.s-main{gap:20px;margin-top:16px}.lead h3{font-size:28px}.side h4,.row3 h4{font-size:20px}.cta p{font-size:30px}.cta input,.cta button{width:100%}}
 </style>
 <div class="wrap">
 <figure class="browser" style="margin-inline:0" aria-label="Homepage preview">
@@ -147,7 +149,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .ladder{margin-top:36px}
 .ladder div{display:flex;align-items:baseline;gap:18px;border-top:1px solid var(--ink);padding:6px 0 12px;white-space:nowrap;overflow:hidden}
 .ladder span:first-child{width:34px;flex:none;font-size:15px;color:var(--red)}
-@media(max-width:700px){.cols>div{border-left:0;padding:0;border-top:1px solid var(--ink);padding-top:12px}}
+@media(max-width:700px){.cols>div,.cols>div:first-child{border-left:0;padding:12px 0 0;border-top:1px solid var(--ink)}.cols p{text-align:left;hyphens:manual}.ladder div{white-space:normal;gap:12px}.ladder span:first-child{width:28px}}
 </style>
 <section class="band wrap" id="type">
 <h2 class="sec">– Type –</h2>
@@ -184,6 +186,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .pc .md span{font-size:17cqw;line-height:1;color:var(--red);text-align:center}
 .pc .md p{margin:0;border-left:1px solid var(--ink);padding-left:3.3cqw;font-size:7.4cqw;line-height:1.06}
 .pc .ft{display:flex;justify-content:space-between;border-top:1px solid var(--ink);padding-top:1.1cqw;font-size:2.2cqw}
+@media(max-width:600px){.asset figcaption{flex-direction:column;gap:2px}.asset figcaption span:last-child{color:var(--soft);font-size:15px}.assets{gap:32px}}
 </style>
 <section class="band wrap" id="assets">
 <h2 class="sec">– Uploads –</h2>
@@ -202,7 +205,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .rows .k{font-size:15px;color:var(--red)}
 .rows .t{font-size:26px;line-height:1.2}
 .rows .d{font-size:18px;line-height:1.45}
-@media(max-width:600px){.rows .row{grid-template-columns:32px minmax(0,1fr)}.rows .d{grid-column:2}}
+@media(max-width:600px){.rows .row{grid-template-columns:28px minmax(0,1fr);gap:4px 12px}.rows .d{grid-column:2;font-size:17px}.rows .t{font-size:24px}.subs p{font-size:26px}.dep h3{font-size:26px}.steps li{font-size:17px;gap:12px}.cen{font-size:17px}}
 </style>
 <section class="band wrap" id="homepage">
 <h2 class="sec">– Homepage –</h2>
